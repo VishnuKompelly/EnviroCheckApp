@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.EnviroCheck.Inspector" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF7FF</item>
+        <item name="android:statusBarColor">#6750A4</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="colorPrimary">#6750A4</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+</resources>
